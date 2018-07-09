@@ -21,6 +21,10 @@ For capturing traffic for a specific board, we need to know its GAP advertisemen
    ubertooth-btle -f -t 00:7e:6b:5f:95:30 -c /tmp/pipe
 ```
 
+Please note that it may take a few attempts in Ubertooth to get actually connected.  If Ubertooth doesn't follow your connection, simply disconnect and connect again.
+
 Useful filters
 ==============
-```
+
+* Filter out empty keep-alive packets: `btle.data_header.llid != 0x1`
+* 
